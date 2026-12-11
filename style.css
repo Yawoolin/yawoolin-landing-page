@@ -3013,6 +3013,11 @@ body .form .eyebrow {
     background: linear-gradient(to bottom,#080808 0%,#555 42%,#ccc 78%,#fff 100%);
 }
 
+/* The fade above already ends in white; a divider line here shows as a stray rule under it. */
+#clientVoice + .statement {
+    border-top: none;
+}
+
 
 /* --- 반응형 / 애니메이션 --- */
 @media (prefers-reduced-motion:reduce) {
