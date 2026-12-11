@@ -1,0 +1,1 @@
+(()=>{const d=document.getElementById('entryPromo');d.querySelectorAll('[data-ep-close]').forEach(b=>b.addEventListener('click',()=>d.close()));document.getElementById('entryPromoCta').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()});if(!location.hash)d.showModal()})();
