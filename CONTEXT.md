@@ -9,3 +9,6 @@ so `.claude/` and `.agents/` are not served.
   CORS simple request; Apps Script cannot answer preflight.
 - The Apps Script URL is public by design. Validation, honeypot (`website`), and formula-injection
   escaping live server-side in `Code.gs`.
+- **Tracking**: `analytics.js` (in `<head>`) creates `dataLayer`, loads GTM only when `config.js`
+  `gtmId` is set, and pushes `cta_click`; `script.js` pushes `generate_lead` after the endpoint
+  confirms the save. Event contract is in README.md. Never push name/phone to `dataLayer`.

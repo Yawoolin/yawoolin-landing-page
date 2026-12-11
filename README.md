@@ -24,3 +24,16 @@
 ```bash
 npx serve .
 ```
+
+## GTM(구글 태그 관리자)
+
+`config.js`의 `gtmId`에 컨테이너 ID(`GTM-XXXXXXX`)를 넣고 `main`에 푸시하면 켜집니다. 비어 있으면 GTM을 불러오지 않습니다.
+
+페이지가 보내는 dataLayer 이벤트(GTM에서 「맞춤 이벤트」 트리거로 사용):
+
+| 이벤트 | 언제 | 변수 |
+|---|---|---|
+| `generate_lead` | 상담 신청이 시트에 저장된 순간 (전환 기준) | `form_id` = `apply` |
+| `cta_click` | 「1:1 맞춤 제안받기」 링크 클릭 | `cta_location` = `header`, `mobile_header`, `entry_popup`, 지역 팝업 id(예: `gumiDialog`) |
+
+성함·전화번호는 dataLayer에 넣지 않습니다(광고 플랫폼 정책상 개인정보 전송 금지).

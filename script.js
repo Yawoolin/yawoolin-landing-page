@@ -31,6 +31,8 @@
       const json = await res.json();
       if (!json.ok) throw new Error(json.error || "rejected");
       form.reset();
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: "generate_lead", form_id: "apply" });
       status.textContent = "접수되었습니다. 담당자가 곧 연락드리겠습니다.";
     } catch (err) {
       console.error(err);
