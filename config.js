@@ -2,5 +2,5 @@
 // Empty string = not connected yet: the form validates but tells the visitor it cannot accept yet.
 // Setup: README.md, section "구글 시트 연결".
 window.LANDING_CONFIG = {
-  sheetEndpoint: "",
+  sheetEndpoint: "https://script.google.com/macros/s/AKfycbz-Vr3fnzZm1oxhgZTvRuBbnRjUWCAaJ0Htklmn09taGqmAmSsGUbeohqgMhFgwfg6I/exec",
 };
